@@ -1,6 +1,6 @@
-# 多平台商品 Feed 聚合与比价后端（ModeSens ETL Demo）
+# 多平台商品 Feed 聚合与比价后端（Price Feed Aggregator）
 
-一个面向跨境电商多源比价场景的轻量级 **Python + Django + ETL + SQL + 缓存** 实战项目。
+一个面向跨境电商多源比价场景的 **Python + Django + ETL + SQL + 缓存** 后端服务。
 
 ## 架构概览
 
