@@ -1,0 +1,32 @@
+[
+  {
+    "sku": "NK-AM90-BLK",
+    "title": "  Nike Air Max 90 Running Shoes  ",
+    "brand": "nike",
+    "category": "Shoes",
+    "price": "129.99",
+    "currency": "USD",
+    "size": "42",
+    "stock": 15
+  },
+  {
+    "sku": "AD-UB22-WHT",
+    "title": "Adidas Ultraboost 22",
+    "brand": "ADIDAS",
+    "category": "Shoes",
+    "price": -50,
+    "currency": "USD",
+    "size": "41",
+    "stock": 5
+  },
+  {
+    "sku": "NB-574-GRY",
+    "title": "New Balance 574 Classic",
+    "brand": "New Balance",
+    "category": "Shoes",
+    "price": "89.50",
+    "currency": "USD",
+    "size": "43",
+    "stock": 0
+  }
+]

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+  <item>
+    <sku>GC-LOAF-BRN</sku>
+    <title>Gucci Horsebit 1953 Loafer</title>
+    <brand>GUCCI</brand>
+    <category>Shoes</category>
+    <price>850.00</price>
+    <currency>USD</currency>
+    <size>41</size>
+    <stock>2</stock>
+  </item>
+  <item>
+    <sku>PR-TOTE-BLK</sku>
+    <title>Prada Re-Nylon Tote</title>
+    <brand>Prada</brand>
+    <category>Bags</category>
+    <price>invalid_price</price>
+    <currency>USD</currency>
+    <size>M</size>
+    <stock>6</stock>
+  </item>
+</catalog>
